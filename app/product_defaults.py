@@ -1,0 +1,6 @@
+"""Build-time public product defaults. Never place secrets here."""
+DEFAULT_LICENSE_SERVER_URL = ""
+DEFAULT_UPDATE_CHANNEL = "stable"
+DEFAULT_PRODUCT_NAME = "Sitecta"
+DEFAULT_PRODUCT_TAGLINE = "Система возможностей для корпоративных продаж"
+DEFAULT_PUBLISHER = "Sitecta"
